@@ -1,0 +1,20 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]      # 屏蔽 .pyc, .pyo, .pyd
+*$py.class
+venv/
+.env/
+env/
+.venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+*.jpg
+*.mp4
+*.avi
+output_*.mp4
