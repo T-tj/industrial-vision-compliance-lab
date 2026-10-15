@@ -18,3 +18,4 @@ htmlcov/
 *.mp4
 *.avi
 output_*.mp4
+sandbox/output/
