@@ -14,8 +14,27 @@ dist/
 htmlcov/
 .ipynb_checkpoints/
 
-*.jpg
+# ===== video =====
 *.mp4
 *.avi
 output_*.mp4
 sandbox/output/
+
+# ===== model =====
+*.pt
+
+# ===== 常见图片格式扩展 =====
+*.png
+*.jpeg
+*.webp
+*.jpg
+
+# ===== YOLO 训练/推理默认输出目录 =====
+runs/
+weights/
+
+# ===== 系统/IDE/日志杂项 =====
+.vscode/
+Thumbs.db
+.DS_Store
+*.log
